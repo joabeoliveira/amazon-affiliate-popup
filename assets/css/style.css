@@ -1,0 +1,235 @@
+/* POPUP */
+.mpp-popup {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.mpp-popup-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 320px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.mpp-popup img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+#mpp-close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+/* BANNER */
+.mpp-banner {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 25px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mpp-banner img {
+    max-width: 120px;
+    border-radius: 8px;
+}
+
+.mpp-banner-info h4 {
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.mpp-banner-info {
+    flex: 1;
+}
+
+.mpp-banner .mpp-price {
+    display: block;
+    font-weight: bold;
+    color: #007600;
+    margin-bottom: 8px;
+}
+
+/* CARD */
+.mpp-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    max-width: 200px;
+    margin: 15px auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mpp-card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.mpp-card h4 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.mpp-card .mpp-price {
+    font-weight: bold;
+    color: #007600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.mpp-card .mpp-btn {
+    background-color: #ff9900;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.mpp-card .mpp-btn:hover {
+    background-color: #e68a00;
+}
+
+
+/* CARROSSEL */
+.mpp-carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.mpp-carousel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.mpp-carousel::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+.mpp-carousel-item {
+    flex: 0 0 auto;
+    width: 180px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mpp-carousel-item img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.mpp-carousel-item h4 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.mpp-carousel-item .mpp-price {
+    font-weight: bold;
+    color: #007600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.mpp-carousel-item .mpp-btn {
+    background-color: #ff9900;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+}
+
+.mpp-carousel-item .mpp-btn:hover {
+    background-color: #e68a00;
+}
+
+/* GRID */
+.mpp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.mpp-grid-item {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mpp-grid-item img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.mpp-grid-item h4 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.mpp-grid-item .mpp-price {
+    font-weight: bold;
+    color: #007600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.mpp-grid-item .mpp-btn {
+    background-color: #ff9900;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+}
+
+.mpp-grid-item .mpp-btn:hover {
+    background-color: #e68a00;
+}
+
